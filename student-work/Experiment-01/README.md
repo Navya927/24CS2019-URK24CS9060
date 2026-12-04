@@ -15,3 +15,7 @@ git operations
 7.pull request
 result 
 git operations were succesffully performed.
+##FEATURE UPDATE 
+this contet was added using separate git branch
+branch name :feature-uodate
+purpose:to ddemonstrate git branching
